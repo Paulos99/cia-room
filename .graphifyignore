@@ -1,0 +1,21 @@
+# Чужой минифицированный код и тяжёлые файлы.
+# Свой JS, сборщик страниц и пример приёмника заявок индексируются.
+# js/vendor это не корневой vendor/, его нужно назвать отдельно.
+
+js/vendor/
+литература/
+assets/
+graphify-out/
+.specify/
+.cursor/
+specs/
+*.pdf
+*.djvu
+*.doc
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.svg
+*.gif
+*.ico

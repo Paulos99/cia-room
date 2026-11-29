@@ -1,6 +1,19 @@
 *.py
+!.specify/**/*.py
 *_snip.txt
 *_full.txt
 form_rest.txt
 comp_snip.txt
 Мастер-промпт*.txt
+
+# Graphify: в git лежат отчёт, graph.json и graph.html.
+# Кэш и маркер с абсолютным путём машины не коммитим.
+graphify-out/cache/
+graphify-out/.graphify_root
+graphify-out/manifest.json
+graphify-out/.graphify_analysis.json
+graphify-out/.graphify_labels.json
+graphify-out/.graphify_labels.json.sig
+graphify-out/.graphify_labels.pending.json
+graphify-out/.graphify_partition_cache.json
+graphify-out/.graphify_build_state.json

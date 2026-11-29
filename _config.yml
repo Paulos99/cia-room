@@ -1,0 +1,18 @@
+# GitHub Pages собирает этот репозиторий Jekyll с ветки main.
+# В Jekyll 3.9 список exclude из файла заменяет умолчание, поэтому
+# ниже повторены штатные исключения и CNAME из GitHub Pages.
+# specs, graphify-out и AGENTS.md не публикуем: их markdown Jekyll
+# может принять за страницы и остановить выкладку.
+# Каталоги сайта (css, js, assets, services, blog, about) здесь не указаны.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - CNAME
+  - specs
+  - graphify-out
+  - AGENTS.md
